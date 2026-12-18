@@ -1,0 +1,44 @@
+{
+  "T_amb_C": 30.0,
+  "P_amb_Pa": 101325.0,
+  "x_O2_air": 0.209,
+  "P_fill_MPa_abs": 0.7,
+  "V_comp_m3": 1.0,
+  "d_hole_mm": 50.0,
+  "Cd": 0.61,
+  "m_GIS_total_kg": 1200.0,
+  "leak_rate_pct_per_year": 0.5,
+  "hall": {
+    "L": 40.0,
+    "W": 12.0,
+    "H": 9.0,
+    "ACH": 2.0
+  },
+  "basement": {
+    "L": 40.0,
+    "W": 12.0,
+    "H": 3.0,
+    "ACH": 0.5
+  },
+  "trench": {
+    "L": 20.0,
+    "W": 1.0,
+    "H": 1.0,
+    "ACH": 0.0
+  },
+  "ACH_hall_fail": 0.2,
+  "k_mix": 0.3,
+  "phi_lower": 0.8,
+  "beta_exchange_ACH": 0.2,
+  "t_end_burst_s": 7200,
+  "t_end_chronic_s": 1209600,
+  "O2_limits_pct": [
+    19.5,
+    16.0,
+    12.0,
+    10.0
+  ],
+  "SF6_TLV_ppm": 1000.0,
+  "mc_N": 1000,
+  "mc_seed": 2026
+}
